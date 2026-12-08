@@ -1,65 +1,214 @@
-# Enterprise Banking – Credit Risk & Portfolio Intelligence Platform
+# 🏦 Enterprise Banking – Credit Risk & Portfolio Intelligence Platform
 
-## Project Overview
+<p align="center">
+  <strong>An Enterprise-Style Power BI Solution for Banking Analytics, Credit Risk Monitoring & Portfolio Intelligence</strong>
+</p>
 
-An enterprise-style Banking Analytics and Credit Risk Intelligence solution developed using Microsoft Power BI.
+<p align="center">
+  <img src="https://img.shields.io/badge/Power%20BI-Enterprise%20Analytics-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI" />
+  <img src="https://img.shields.io/badge/DAX-Advanced%20Analytics-4479A1?style=for-the-badge" alt="DAX" />
+  <img src="https://img.shields.io/badge/Power%20Query-Data%20Transformation-217346?style=for-the-badge" alt="Power Query" />
+  <img src="https://img.shields.io/badge/Data%20Modeling-Star%20Schema-6C63FF?style=for-the-badge" alt="Star Schema" />
+</p>
 
-This project demonstrates the development of an end-to-end Business Intelligence solution for monitoring loan portfolios, identifying credit risk, analyzing customer behavior, evaluating branch performance, and tracking collections and recovery.
+---
 
-The solution simulates a real-world banking environment using entirely synthetic datasets.
+## 🚀 Project Overview
 
-## Business Objectives
+**Enterprise Banking – Credit Risk & Portfolio Intelligence Platform** is an enterprise-style Business Intelligence solution developed using Microsoft Power BI.
 
-- Monitor overall loan portfolio performance.
-- Identify Non-Performing Assets (NPA) and high-risk loan segments.
-- Analyze customer lending patterns and portfolio exposure.
-- Evaluate branch and regional performance.
-- Monitor collection efficiency and recovery performance.
-- Support management decision-making through interactive dashboards.
+The project simulates a real-world banking analytics environment, providing insights into loan portfolio performance, credit risk exposure, customer lending behavior, branch operations, and collections effectiveness.
 
-## Technology Stack
+It brings multiple banking functions together through five interactive dashboard modules, helping management monitor portfolio health, identify risk patterns, and evaluate operational performance.
+
+All datasets used in this project are synthetic.
+
+## 🎯 Business Objectives
+
+- 📊 Monitor overall loan portfolio performance.
+- ⚠️ Identify Non-Performing Assets (NPA) and high-risk loan segments.
+- 👥 Analyze customer lending patterns and portfolio exposure.
+- 🏢 Evaluate branch and regional performance.
+- 💰 Monitor collection efficiency and recovery performance.
+- 📈 Support management decision-making through interactive analytics.
+
+## 🛠️ Technology Stack
 
 | Technology | Purpose |
 |---|---|
-| Power BI Desktop | Interactive dashboards and reporting |
-| DAX | Advanced business calculations and KPIs |
-| Power Query | Data cleaning and transformation |
-| Star Schema | Dimensional data modeling |
-| Dynamic RLS | Branch-level data security |
-| Incremental Refresh | Optimized data refresh configuration |
+| 🟨 **Power BI Desktop** | Interactive dashboards and reporting |
+| 📐 **DAX** | Advanced business calculations and KPIs |
+| 🔄 **Power Query** | Data cleaning and transformation |
+| 🏗️ **Star Schema** | Dimensional data modeling |
+| 🔐 **Dynamic RLS** | Branch-level data security |
+| ⚡ **Incremental Refresh** | Optimized data refresh configuration |
 
-## Dashboard Modules
+## 🖥️ Dashboard Modules
 
-The solution contains five interactive dashboard pages:
+The solution consists of five interactive report pages:
 
-1. Executive Overview
-2. Credit Risk Analysis
-3. Customer Portfolio Analytics
-4. Branch & Regional Performance
-5. Collections & Recovery Analytics
+| Module | Business Focus |
+|---|---|
+| 📊 Executive Overview | Overall portfolio health and key banking KPIs |
+| ⚠️ Credit Risk Analysis | NPA monitoring, delinquency, and risk exposure |
+| 👥 Customer Portfolio Analytics | Customer lending patterns and risk segmentation |
+| 🏢 Branch & Regional Performance | Branch-level portfolio and regional comparisons |
+| 💰 Collections & Recovery Analytics | Collection efficiency and recovery performance |
 
-## Advanced Power BI Capabilities
+## 🖼️ Dashboard Previews
 
-- Star Schema data modeling
-- Advanced DAX measures and calculations
-- Dynamic Row-Level Security (RLS)
-- Incremental Refresh configuration
-- KPI-driven analytics
-- Interactive filtering and page navigation
-- Customer and portfolio risk segmentation
-- Branch-level performance analysis
+Explore the five dashboard pages below.
 
-## Project Architecture
+### 1️⃣ Executive Overview
 
-Synthetic Banking Datasets → Power Query Data Transformation → Star Schema Data Model → Advanced DAX Measures → Five Power BI Dashboards → Dynamic RLS & Incremental Refresh
+A consolidated view of the banking portfolio, key performance indicators, and overall loan performance.
 
-## Data Disclaimer
+![Executive Overview](01_Dashboard_Previews/01_Executive_Overview.png)
 
-All datasets used in this project are synthetic and created exclusively for demonstration and educational purposes.
+### 2️⃣ Credit Risk Analysis
 
-No confidential, proprietary, or employer-owned data has been used.
+Analyze NPA exposure, overdue loans, delinquency buckets, and credit risk patterns.
 
-## Copyright & Usage
+![Credit Risk Analysis](01_Dashboard_Previews/02_Credit_Risk_Analysis.png)
+
+### 3️⃣ Customer Portfolio Analytics
+
+Understand customer lending behavior, portfolio distribution, and customer risk segments.
+
+![Customer Portfolio Analytics](01_Dashboard_Previews/03_Customer_Portfolio_Analytics.png)
+
+### 4️⃣ Branch & Regional Performance
+
+Evaluate branch-level performance, regional exposure, and lending distribution.
+
+![Branch & Regional Performance](01_Dashboard_Previews/04_Branch_Regional_Performance.png)
+
+### 5️⃣ Collections & Recovery Analytics
+
+Monitor collection activities, recovery performance, and collection effectiveness.
+
+![Collections & Recovery](01_Dashboard_Previews/05_Collections_Recovery.png)
+
+---
+
+## ⚡ Advanced Power BI Capabilities
+
+This project demonstrates several advanced Power BI development capabilities:
+
+- 🏗️ **Star Schema Data Modeling** – Structured dimensional architecture.
+- 📐 **Advanced DAX** – Business measures and portfolio calculations.
+- 🔐 **Dynamic Row-Level Security (RLS)** – User-based branch access control.
+- ⚡ **Incremental Refresh** – Configured refresh policies across fact tables.
+- 📊 **KPI-Driven Analytics** – Business-focused performance indicators.
+- 🎛️ **Interactive Reporting** – Dynamic filtering and page navigation.
+- 🎯 **Risk Segmentation** – Customer and portfolio risk classification.
+- 🏢 **Branch-Level Analytics** – Regional and operational performance monitoring.
+
+## 🏛️ Project Architecture
+
+The solution follows a structured Business Intelligence development workflow:
+
+```text
+Synthetic Banking Datasets
+          |
+          ▼
+Power Query Transformation
+          |
+          ▼
+Star Schema Data Model
+          |
+          ▼
+Advanced DAX Measures
+          |
+          ▼
+Five Interactive Power BI Dashboards
+          |
+          ▼
+Dynamic RLS & Incremental Refresh
+```
+
+---
+
+# 🗂️ Data Architecture & Data Model
+
+## 🏗️ Data Model Overview
+
+The project follows a dimensional data modeling approach designed to support enterprise banking analytics and credit risk reporting.
+
+The architecture consists of:
+
+- **3 Fact Tables**
+- **4 Dimension Tables**
+- **4 Supporting Tables**
+- Shared dimensions for consistent analytical reporting
+- Dynamic Row-Level Security implementation
+
+## 📦 Fact Tables
+
+| Table | Description |
+|---|---|
+| `Fact_Loan` | Loan disbursement and outstanding portfolio data |
+| `Fact_Payment` | Payment transactions and repayment information |
+| `Fact_Collections` | Collection activities and recovery information |
+
+## 🧩 Dimension Tables
+
+| Table | Description |
+|---|---|
+| `Dim_Customer` | Customer demographic and income information |
+| `Dim_Branch` | Branch and regional information |
+| `Dim_Product` | Loan product information |
+| `Dim_Calendar` | Centralized date dimension |
+
+## ⚙️ Supporting Tables
+
+- `A_Measure`
+- `Portfolio_Performance`
+- `Customer_Risk_Segment`
+- `SecurityAccess`
+
+## 📚 Technical Documentation
+
+Detailed project documentation is organized into the following sections:
+
+| Documentation | Description |
+|---|---|
+| 📘 [Data Model Overview](03_Data_Model/README.md) | Data modeling approach and structure |
+| 🔗 [Table Relationships](03_Data_Model/Table_Relationships.md) | Relationships between model tables |
+| 📖 [Table Dictionary](03_Data_Model/Table_Dictionary.md) | Table and column descriptions |
+| 🖼️ [Data Model Diagram](03_Data_Model/Data_Model_Diagram.png) | Visual representation of the data model |
+| 🔐 [Dynamic RLS Documentation](05_RLS_Security/README.md) | Security implementation and access logic |
+| 📂 [Project Documentation](06_Project_Documentation/README.md) | Additional technical documentation |
+
+## 🛡️ Data Governance & Security
+
+- Synthetic banking datasets used throughout the project.
+- Dynamic Row-Level Security implementation.
+- Shared dimensional architecture.
+- Active and inactive date relationships.
+- Centralized DAX measure management.
+- Branch-level data access control.
+
+## 🎯 Project Outcomes
+
+The solution demonstrates how Power BI can be used to transform banking data into actionable business intelligence.
+
+Key analytical outcomes include:
+
+- Improved visibility into loan portfolio health.
+- Identification of NPA and high-risk lending segments.
+- Better understanding of customer and product exposure.
+- Comparative branch and regional performance analysis.
+- Monitoring of collection and recovery effectiveness.
+- Secure branch-level reporting through Dynamic RLS.
+
+## ⚠️ Data Disclaimer
+
+All datasets used in this project are synthetic and created exclusively for educational and portfolio demonstration purposes.
+
+No confidential, proprietary, customer, or employer-owned data has been used.
+
+## ©️ Copyright & Usage
 
 © 2026. All rights reserved.
 
@@ -69,105 +218,25 @@ The original Power BI dashboard designs, project architecture, data models, DAX 
 
 Viewing this repository for learning and evaluation is permitted. Reproduction, redistribution, or commercial use of original project materials requires prior written permission.
 
-## Author
+## 👨‍💻 Author
 
-**[Nitesh Das]**
+**Nitesh Das**
 
-Power BI Developer | Business Intelligence Consultant
+*Power BI Developer | Business Intelligence Consultant*
 
-Core Expertise:
+**Core Expertise**
+
 - Enterprise Power BI Development
 - Banking & Credit Risk Analytics
 - Advanced DAX & Data Modeling
 - Power Query & Data Transformation
 - Dynamic Row-Level Security
-- Dashboard Design & Performance Optimization
-
-Professional Profile: [Coming soon]
+- Interactive Dashboard Development
 
 ---
 
-## Dashboard Previews
-
-The following dashboards provide an interactive view of the banking portfolio and credit risk analytics solution.
-
-### 1. Executive Overview
-![Executive Overview](01_Dashboard_Previews/01_Executive_Overview.png)
-
-### 2. Credit Risk Analysis
-![Credit Risk Analysis](01_Dashboard_Previews/02_Credit_Risk_Analysis.png)
-
-### 3. Customer Portfolio Analytics
-![Customer Portfolio Analytics](01_Dashboard_Previews/03_Customer_Portfolio_Analytics.png)
-
-### 4. Branch & Regional Performance
-![Branch & Regional Performance](01_Dashboard_Previews/04_Branch_Regional_Performance.png)
-
-### 5. Collections & Recovery Analytics
-![Collections & Recovery](01_Dashboard_Previews/05_Collections_Recovery.png)
-
-
-
----
-
-# Data Architecture & Data Model
-
-The project follows a dimensional data modeling approach designed to support enterprise banking analytics and credit risk reporting.
-
-## Data Model Architecture
-
-The architecture consists of:
-
-- 3 Fact Tables
-- 4 Dimension Tables
-- 4 Supporting Tables
-- Shared dimensions for consistent analytical reporting
-- Dynamic Row-Level Security (RLS)
-
-## Fact Tables
-
-| Table | Description |
-|---|---|
-| Fact_Loan | Loan disbursement and outstanding portfolio data |
-| Fact_Payment | Payment transactions and repayment information |
-| Fact_Collections | Collections and recovery activities |
-
-## Dimension Tables
-
-| Table | Description |
-|---|---|
-| Dim_Customer | Customer demographic and income information |
-| Dim_Branch | Branch and regional information |
-| Dim_Product | Loan product information |
-| Dim_Calendar | Centralized date dimension |
-
-## Supporting Tables
-
-- A_Measure
-- Portfolio_Performance
-- Customer_Risk_Segment
-- SecurityAccess
-
-## Technical Documentation
-
-Detailed technical documentation is available below:
-
-- [Data Model Overview](03_Data_Model/README.md)
-- [Table Relationships](03_Data_Model/Table_Relationships.md)
-- [Table Dictionary](03_Data_Model/Table_Dictionary.md)
-- [Data Model Diagram](03_Data_Model/Data_Model_Diagram.png)
-- [Dynamic RLS Documentation](05_RLS_Security/README.md)
-- [Project Documentation](06_Project_Documentation/README.md)
-
-## Data Governance
-
-- Synthetic banking datasets only.
-- Dynamic Row-Level Security implementation.
-- Shared dimensional architecture.
-- Active and inactive date relationships.
-- Centralized DAX measure management.
-
----
-
-**Project Note:** This solution was developed using Microsoft Power BI Desktop, Power Query, DAX, and Star Schema data modeling. All banking data is synthetic and intended exclusively for demonstration and portfolio purposes.
-
+<p align="center">
+  <strong>🏦 Enterprise Banking Analytics | Built with Microsoft Power BI</strong>
+  <br/>
+  <sub>Turning Banking Data into Actionable Business Intelligence</sub>
+</p>
